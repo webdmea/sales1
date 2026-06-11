@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>এক্সপোর্ট কটন টি-শার্ট ২ পিস কম্বো - মাত্র ৫৫০ টাকা</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --red: #E8232A;
+    --red-dark: #c0111a;
+    --green: #1a8c3c;
+    --green-dark: #146b2e;
+    --orange: #FF6B00;
+    --yellow: #FFD600;
+    --dark: #1a1a1a;
+    --mid: #444;
+    --light: #f7f7f7;
+    --white: #ffffff;
+    --border: #e0e0e0;
+    --shadow: 0 4px 24px rgba(0,0,0,0.10);
+  }
+
+  body {
+    font-family: 'Hind Siliguri', sans-serif;
+    background: #f0f0f0;
+    color: var(--dark);
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  /* TOP BAR */
+  .topbar {
+    background: var(--red);
+    color: white;
+    text-align: center;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+  .topbar span { background: var(--yellow); color: var(--dark); padding: 2px 10px; border-radius: 4px; margin-left: 6px; font-weight: 700; }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
+    color: white;
+    text-align: center;
+    padding: 36px 20px 28px;
+  }
+  .hero h1 {
+    font-size: clamp(22px, 5vw, 34px);
+    font-weight: 700;
+    line-height: 1.35;
+    margin-bottom: 10px;
+  }
+  .hero h1 span { color: var(--yellow); }
+  .hero .original-price {
+    font-size: 18px;
+    color: #aaa;
+    text-decoration: line-through;
+    margin-bottom: 4px;
+  }
+  .hero .sale-price {
+    font-size: clamp(28px, 7vw, 48px);
+    font-weight: 700;
+    color: var(--yellow);
+    margin-bottom: 8px;
+  }
+  .hero .badge {
+    display: inline-block;
+    background: var(--red);
+    color: white;
+    padding: 5px 18px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+
+  .cta-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    color: white;
+    padding: 16px 36px;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    max-width: 420px;
+    transition: transform 0.15s, box-shadow 0.15s;
+    box-shadow: 0 6px 20px rgba(37,211,102,0.4);
+    position: relative;
+    overflow: hidden;
+  }
+  .cta-btn::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: rgba(255,255,255,0.08);
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(37,211,102,0.5); }
+  .cta-btn:hover::before { opacity: 1; }
+  .cta-btn .arrow { margin-left: 8px; }
+
+  /* CONTAINER */
+  .container { max-width: 640px; margin: 0 auto; padding: 0 12px; }
+
+  /* PRODUCT GALLERY */
+  .gallery-section {
+    background: white;
+    padding: 20px 0 12px;
+  }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    padding: 0 12px;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  .gallery-grid img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    aspect-ratio: 1/1;
+    background: #eee;
+    display: block;
+  }
+  .gallery-grid img.main { grid-column: 1 / -1; aspect-ratio: 16/9; }
+
+  /* TRUST BADGES */
+  .trust-strip {
+    background: var(--green);
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    flex-wrap: wrap;
+    padding: 0;
+  }
+  .trust-item {
+    flex: 1;
+    min-width: 100px;
+    text-align: center;
+    padding: 14px 8px;
+    font-size: 13px;
+    font-weight: 600;
+    border-right: 1px solid rgba(255,255,255,0.2);
+  }
+  .trust-item:last-child { border-right: none; }
+  .trust-item .icon { font-size: 22px; display: block; margin-bottom: 3px; }
+
+  /* SECTION HEADING */
+  .section { background: white; margin-top: 10px; padding: 24px 20px; }
+  .section-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--yellow);
+    display: flex; align-items: center; gap: 8px;
+  }
+
+  /* SIZE CHART */
+  .size-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .size-table th { background: #1a1a2e; color: white; padding: 10px 12px; text-align: center; }
+  .size-table td { padding: 10px 12px; text-align: center; border-bottom: 1px solid var(--border); }
+  .size-table tr:nth-child(even) td { background: #f9f9f9; }
+
+  /* PRODUCT FEATURES */
+  .feature-list { list-style: none; }
+  .feature-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex; align-items: center; gap: 10px;
+    font-size: 15px;
+  }
+  .feature-list li:last-child { border-bottom: none; }
+  .feature-list .dot { color: var(--green); font-size: 18px; font-weight: 700; }
+
+  /* DIVIDER CTA */
+  .divider-cta {
+    background: linear-gradient(135deg, #0f3460, #1a1a2e);
+    padding: 20px;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  /* ORDER FORM */
+  .order-section {
+    background: white;
+    margin-top: 10px;
+    padding: 28px 20px;
+    border-top: 4px solid var(--red);
+  }
+  .order-title {
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 6px;
+    color: var(--red);
+  }
+  .order-subtitle {
+    text-align: center;
+    color: var(--mid);
+    margin-bottom: 24px;
+    font-size: 14px;
+  }
+
+  .form-group { margin-bottom: 18px; }
+  .form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 15px;
+    color: var(--dark);
+  }
+  .form-group label .req { color: var(--red); }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    padding: 13px 16px;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    font-family: 'Hind Siliguri', sans-serif;
+    font-size: 15px;
+    color: var(--dark);
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    background: #fafafa;
+  }
+  .form-group input:focus, .form-group select:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(26,140,60,0.1);
+    background: white;
+  }
+
+  /* QUANTITY */
+  .qty-wrapper {
+    display: flex; align-items: center; gap: 0;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    overflow: hidden; width: fit-content; background: #fafafa;
+  }
+  .qty-btn {
+    width: 44px; height: 44px;
+    background: #f0f0f0;
+    border: none; cursor: pointer;
+    font-size: 20px; font-weight: 700;
+    color: var(--dark);
+    transition: background 0.15s;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .qty-btn:hover { background: var(--yellow); }
+  .qty-input {
+    width: 56px; height: 44px;
+    border: none !important;
+    border-left: 1.5px solid var(--border) !important;
+    border-right: 1.5px solid var(--border) !important;
+    border-radius: 0 !important;
+    text-align: center;
+    font-size: 18px; font-weight: 700;
+    background: white !important;
+  }
+
+  /* SIZE SELECTOR */
+  .size-options { display: flex; flex-wrap: wrap; gap: 8px; }
+  .size-opt {
+    padding: 8px 18px;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.15s;
+    background: white;
+  }
+  .size-opt:hover { border-color: var(--green); color: var(--green); }
+  .size-opt.active { border-color: var(--green); background: var(--green); color: white; }
+
+  /* SHIPPING SELECTOR */
+  .shipping-options { display: flex; flex-direction: column; gap: 10px; }
+  .shipping-opt {
+    display: flex; align-items: center; gap: 12px;
+    padding: 14px 16px;
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.15s;
+    background: white;
+  }
+  .shipping-opt.active { border-color: var(--green); background: #f0faf4; }
+  .shipping-opt input[type="radio"] { accent-color: var(--green); width: 18px; height: 18px; }
+  .shipping-opt .ship-name { font-weight: 600; font-size: 15px; }
+  .shipping-opt .ship-price { margin-left: auto; font-weight: 700; color: var(--green); font-size: 16px; }
+
+  /* ORDER SUMMARY */
+  .order-summary {
+    background: #f9fafb;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+    margin: 20px 0;
+  }
+  .summary-row {
+    display: flex; justify-content: space-between;
+    padding: 8px 0;
+    font-size: 15px;
+    border-bottom: 1px solid #eee;
+  }
+  .summary-row:last-child { border-bottom: none; font-weight: 700; font-size: 17px; }
+  .summary-row .strike { text-decoration: line-through; color: #aaa; font-size: 13px; }
+  .summary-row .save { color: var(--green); font-weight: 600; font-size: 13px; margin-left: 4px; }
+
+  /* SUBMIT BTN */
+  .submit-btn {
+    width: 100%;
+    padding: 18px;
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'Hind Siliguri', sans-serif;
+    box-shadow: 0 6px 20px rgba(37,211,102,0.4);
+    transition: transform 0.15s, box-shadow 0.15s;
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+  }
+  .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(37,211,102,0.5); }
+
+  .cod-note {
+    text-align: center;
+    margin-top: 12px;
+    color: var(--mid);
+    font-size: 13px;
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+  }
+
+  /* SUCCESS MODAL */
+  .modal-overlay {
+    display: none;
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .modal-overlay.show { display: flex; }
+  .modal {
+    background: white;
+    border-radius: 20px;
+    padding: 36px 28px;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    animation: slideUp 0.3s ease;
+  }
+  @keyframes slideUp {
+    from { transform: translateY(30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  .modal .checkmark { font-size: 64px; margin-bottom: 12px; display: block; }
+  .modal h2 { font-size: 22px; font-weight: 700; color: var(--green); margin-bottom: 10px; }
+  .modal p { color: var(--mid); font-size: 15px; margin-bottom: 20px; line-height: 1.7; }
+  .modal .order-info {
+    background: #f0faf4;
+    border-radius: 10px;
+    padding: 14px;
+    margin: 16px 0;
+    font-size: 14px;
+    text-align: left;
+    border-left: 4px solid var(--green);
+  }
+  .modal .order-info strong { color: var(--dark); }
+  .modal-btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    font-family: 'Hind Siliguri', sans-serif;
+    margin-top: 10px;
+    transition: opacity 0.15s;
+  }
+  .modal-btn:hover { opacity: 0.9; }
+  .modal-btn.primary { background: var(--red); color: white; }
+  .modal-btn.secondary { background: #f0f0f0; color: var(--dark); margin-top: 8px; }
+
+  /* FOOTER */
+  footer {
+    background: #1a1a2e;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+    margin-top: 10px;
+  }
+  footer strong { color: white; }
+
+  /* PULSE ANIMATION */
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.04); }
+  }
+  .pulse { animation: pulse 2s infinite; }
+
+  /* ERROR */
+  .err { color: var(--red); font-size: 13px; margin-top: 4px; display: none; }
+  .err.show { display: block; }
+  input.invalid, select.invalid { border-color: var(--red) !important; }
+
+  @media (max-width: 480px) {
+    .trust-item { font-size: 12px; padding: 12px 6px; }
+    .trust-item .icon { font-size: 18px; }
+    .hero h1 { font-size: 21px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  🔥 সীমিত সময়ের অফার! <span>৫০% ছাড়</span> — স্টক শেষ হওয়ার আগেই অর্ডার করুন
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="container">
+    <div class="badge">🏆 এক্সপোর্ট কোয়ালিটি • ১০০% কটন</div>
+    <h1>২ পিস এক্সপোর্ট<br><span>কটন টি-শার্ট কম্বো</span></h1>
+    <div class="original-price">আগের মূল্য: ১,০০০ টাকা</div>
+    <div class="sale-price">মাত্র ৫৫০ টাকা</div>
+    <p style="color:#ccc; margin-bottom:20px; font-size:15px;">ডেলিভারি চার্জসহ মোট ৬৭০ টাকা (ঢাকার বাইরে)</p>
+    <a href="#order" class="cta-btn pulse">
+      ✅ এখনই অর্ডার করুন <span class="arrow">↓</span>
+    </a>
+    <p style="color:#aaa; font-size:13px; margin-top:12px;">📦 ক্যাশ অন ডেলিভারি • বাড়িতে বসে পেমেন্ট</p>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<div class="gallery-section">
+  <div class="gallery-grid">
+    <img src="https://menvicbd.com/wp-content/uploads/2026/02/1-2.jpg" alt="কটন টি-শার্ট ১" class="main" onerror="this.src='https://placehold.co/640x360/1a1a2e/FFD600?text=Cotton+T-Shirt+Combo'">
+    <img src="https://menvicbd.com/wp-content/uploads/2026/02/5-2.jpg" alt="কটন টি-শার্ট ২" onerror="this.src='https://placehold.co/300x300/0f3460/white?text=T-Shirt'">
+    <img src="https://menvicbd.com/wp-content/uploads/2026/02/3-2.jpg" alt="কটন টি-শার্ট ৩" onerror="this.src='https://placehold.co/300x300/16213e/white?text=T-Shirt'">
+    <img src="https://menvicbd.com/wp-content/uploads/2026/02/6-2.jpg" alt="কটন টি-শার্ট ৪" onerror="this.src='https://placehold.co/300x300/0f3460/FFD600?text=T-Shirt'">
+    <img src="https://menvicbd.com/wp-content/uploads/2026/02/4-2.jpg" alt="কটন টি-শার্ট ৫" onerror="this.src='https://placehold.co/300x300/1a1a2e/white?text=T-Shirt'">
+  </div>
+</div>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="trust-item"><span class="icon">🚚</span>দ্রুত ডেলিভারি</div>
+  <div class="trust-item"><span class="icon">💵</span>ক্যাশ অন ডেলিভারি</div>
+  <div class="trust-item"><span class="icon">🔄</span>রিটার্ন সুবিধা</div>
+  <div class="trust-item"><span class="icon">✅</span>১০০% অরিজিনাল</div>
+</div>
+
+<!-- PRODUCT INFO -->
+<div class="section">
+  <div class="container" style="padding:0">
+    <div class="section-title">👕 পণ্যের বিবরণ</div>
+    <ul class="feature-list">
+      <li><span class="dot">✓</span> <strong>ফেব্রিক:</strong> এক্সপোর্ট লেফটওভার (১০০% কটন)</li>
+      <li><span class="dot">✓</span> <strong>স্টাইল:</strong> ক্যাজুয়াল (সামার কালেকশন)</li>
+      <li><span class="dot">✓</span> <strong>জেন্ডার:</strong> পুরুষ</li>
+      <li><span class="dot">✓</span> <strong>প্যাকেজ:</strong> ২ পিস টি-শার্ট কম্বো</li>
+      <li><span class="dot">✓</span> নরম, টেকসই ও আরামদায়ক কাপড়</li>
+      <li><span class="dot">✓</span> গরমে ব্যবহারের জন্য পার্ফেক্ট</li>
+    </ul>
+  </div>
+</div>
+
+<!-- SIZE CHART -->
+<div class="section" style="margin-top:0; border-top:1px solid #f0f0f0;">
+  <div class="container" style="padding:0">
+    <div class="section-title">📏 সাইজ চার্ট</div>
+    <table class="size-table">
+      <thead>
+        <tr>
+          <th>সাইজ</th>
+          <th>বুকের মাপ</th>
+          <th>লেন্থ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>M</strong></td><td>৪০″</td><td>২৮″</td></tr>
+        <tr><td><strong>L</strong></td><td>৪২″</td><td>২৯″</td></tr>
+        <tr><td><strong>XL</strong></td><td>৪৪″</td><td>৩০″</td></tr>
+        <tr><td><strong>2XL</strong></td><td>৪৬″</td><td>৩১″</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- MIDDLE CTA -->
+<div class="divider-cta">
+  <div style="color:#aaa; font-size:14px; margin-bottom:10px;">🔥 সীমিত স্টক বাকি আছে</div>
+  <a href="#order" class="cta-btn" style="max-width:380px;">অর্ডার করতে চাই ↓</a>
+</div>
+
+<!-- RETURN POLICY -->
+<div class="section" style="background:#fff8e1; border-left:4px solid var(--yellow); border-radius:0; margin-top:0;">
+  <div class="container" style="padding:0">
+    <p style="font-size:15px; color:var(--dark);">
+      <strong>⚠️ রিটার্ন পলিসি:</strong> কোনো কারণে পণ্য পছন্দ না হলে ডেলিভারি চার্জ প্রদান করে রিটার্ন করতে পারবেন।
+    </p>
+  </div>
+</div>
+
+<!-- ORDER FORM -->
+<div class="order-section" id="order">
+  <div class="container" style="padding:0">
+    <div class="order-title">📦 অর্ডার ফর্ম পূরণ করুন</div>
+    <div class="order-subtitle">নিচের তথ্য পূরণ করুন এবং WhatsApp-এ অর্ডার নিশ্চিত করুন</div>
+
+    <!-- PRODUCT SELECTOR -->
+    <div class="form-group">
+      <label>পণ্য নির্বাচন করুন <span class="req">*</span></label>
+      <div style="background:#f0faf4; border:2px solid var(--green); border-radius:12px; padding:16px; display:flex; align-items:center; gap:14px;">
+        <img src="https://menvicbd.com/wp-content/uploads/2026/02/2-2-300x300.jpg" alt="পণ্য" style="width:70px; height:70px; border-radius:8px; object-fit:cover;" onerror="this.src='https://placehold.co/70x70/0f3460/white?text=T'">
+        <div>
+          <div style="font-weight:700; font-size:15px;">Cotton T-shirt - P1 (2pcs combo)</div>
+          <div style="margin-top:4px;"><span style="text-decoration:line-through;color:#aaa;font-size:13px;">৳১,০০০</span> <span style="color:var(--green);font-weight:700;font-size:18px;">৳৫৫০</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUANTITY -->
+    <div class="form-group">
+      <label>পরিমাণ (Quantity)</label>
+      <div class="qty-wrapper">
+        <button class="qty-btn" type="button" onclick="changeQty(-1)">−</button>
+        <input type="number" id="qty" class="qty-input" value="1" min="1" max="10" readonly>
+        <button class="qty-btn" type="button" onclick="changeQty(1)">+</button>
+      </div>
+    </div>
+
+    <!-- SIZE -->
+    <div class="form-group">
+      <label>সাইজ নির্বাচন করুন <span class="req">*</span></label>
+      <div class="size-options" id="sizeGroup">
+        <button class="size-opt" type="button" onclick="selectSize(this, 'M')">M</button>
+        <button class="size-opt" type="button" onclick="selectSize(this, 'L')">L</button>
+        <button class="size-opt" type="button" onclick="selectSize(this, 'XL')">XL</button>
+        <button class="size-opt" type="button" onclick="selectSize(this, '2XL')">2XL</button>
+      </div>
+      <div class="err" id="sizeErr">সাইজ নির্বাচন করুন</div>
+    </div>
+
+    <!-- NAME -->
+    <div class="form-group">
+      <label>আপনার নাম <span class="req">*</span></label>
+      <input type="text" id="custName" placeholder="আপনার পুরো নাম লিখুন">
+      <div class="err" id="nameErr">নাম লিখুন</div>
+    </div>
+
+    <!-- PHONE -->
+    <div class="form-group">
+      <label>মোবাইল নাম্বার <span class="req">*</span></label>
+      <input type="tel" id="custPhone" placeholder="01XXXXXXXXX">
+      <div class="err" id="phoneErr">সঠিক মোবাইল নাম্বার লিখুন</div>
+    </div>
+
+    <!-- ADDRESS -->
+    <div class="form-group">
+      <label>সম্পূর্ণ ঠিকানা <span class="req">*</span></label>
+      <input type="text" id="custAddress" placeholder="গ্রাম/এলাকা, উপজেলা, জেলা">
+      <div class="err" id="addrErr">ঠিকানা লিখুন</div>
+    </div>
+
+    <!-- SHIPPING -->
+    <div class="form-group">
+      <label>ডেলিভারি এলাকা <span class="req">*</span></label>
+      <div class="shipping-options">
+        <label class="shipping-opt active" id="shipOutside">
+          <input type="radio" name="shipping" value="120" checked onchange="updateShipping(this)">
+          <div>
+            <div class="ship-name">🗺️ ঢাকার বাইরে (সারাদেশ)</div>
+            <div style="font-size:13px;color:#888;">১-৩ কার্যদিবস</div>
+          </div>
+          <span class="ship-price">৳১২০</span>
+        </label>
+        <label class="shipping-opt" id="shipDhaka">
+          <input type="radio" name="shipping" value="60" onchange="updateShipping(this)">
+          <div>
+            <div class="ship-name">🏙️ ঢাকা সিটি</div>
+            <div style="font-size:13px;color:#888;">পরের দিন ডেলিভারি</div>
+          </div>
+          <span class="ship-price">৳৬০</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- ORDER SUMMARY -->
+    <div class="order-summary">
+      <div class="summary-row">
+        <span>পণ্যের মূল্য (২ পিস × <span id="sumQty">১</span>)</span>
+        <span>৳<span id="sumProduct">৫৫০</span></span>
+      </div>
+      <div class="summary-row">
+        <span>ডেলিভারি চার্জ</span>
+        <span>৳<span id="sumShip">১২০</span></span>
+      </div>
+      <div class="summary-row" style="color:var(--green);">
+        <span>সাশ্রয়</span>
+        <span>−৳<span id="sumSave">৪৫০</span></span>
+      </div>
+      <div class="summary-row">
+        <span><strong>সর্বমোট</strong></span>
+        <span style="color:var(--red);"><strong>৳<span id="sumTotal">৬৭০</span></strong></span>
+      </div>
+    </div>
+
+    <!-- PAYMENT NOTE -->
+    <div style="background:#fff8e1; border-radius:10px; padding:14px; margin-bottom:20px; font-size:14px; color:var(--dark); display:flex; gap:10px; align-items:flex-start;">
+      <span style="font-size:20px;">💵</span>
+      <div><strong>ক্যাশ অন ডেলিভারি:</strong> পণ্য হাতে পাওয়ার পর পেমেন্ট করুন। কোনো অগ্রিম পেমেন্ট নেই।</div>
+    </div>
+
+    <!-- SUBMIT -->
+    <button class="submit-btn" onclick="placeOrder()">
+      <span>📲</span> WhatsApp-এ অর্ডার করুন
+    </button>
+    <div class="cod-note">
+      🔒 আপনার তথ্য সম্পূর্ণ নিরাপদ • ক্যাশ অন ডেলিভারি
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <strong>© ২০২৬ Cotton T-Shirt Store</strong><br>
+  যেকোনো সমস্যায় WhatsApp করুন: <strong>+8801764548756</strong>
+</footer>
+
+<!-- SUCCESS MODAL -->
+<div class="modal-overlay" id="successModal">
+  <div class="modal">
+    <span class="checkmark">🎉</span>
+    <h2>অর্ডার সফল হয়েছে!</h2>
+    <p>আপনার অর্ডার আমাদের WhatsApp-এ পাঠানো হয়েছে। শীঘ্রই আমরা আপনার সাথে যোগাযোগ করব।</p>
+    <div class="order-info" id="orderDetails"></div>
+    <p style="font-size:13px; color:#888; margin-top:10px;">পণ্য ডেলিভারির পর পেমেন্ট করুন — কোনো অগ্রিম প্রয়োজন নেই।</p>
+    <button class="modal-btn primary" onclick="reorder()">🔄 আবার অর্ডার করুন</button>
+    <button class="modal-btn secondary" onclick="closeModal()">✖ বন্ধ করুন</button>
+  </div>
+</div>
+
+<script>
+  const PRICE = 550;
+  const WHATSAPP = '8801764548756'; // without +
+  let selectedSize = '';
+  let shippingCost = 120;
+
+  function changeQty(delta) {
+    const input = document.getElementById('qty');
+    let val = parseInt(input.value) + delta;
+    if (val < 1) val = 1;
+    if (val > 10) val = 10;
+    input.value = val;
+    updateSummary();
+  }
+
+  function selectSize(el, size) {
+    document.querySelectorAll('.size-opt').forEach(b => b.classList.remove('active'));
+    el.classList.add('active');
+    selectedSize = size;
+    document.getElementById('sizeErr').classList.remove('show');
+  }
+
+  function updateShipping(radio) {
+    shippingCost = parseInt(radio.value);
+    document.querySelectorAll('.shipping-opt').forEach(el => el.classList.remove('active'));
+    radio.closest('.shipping-opt').classList.add('active');
+    updateSummary();
+  }
+
+  function updateSummary() {
+    const qty = parseInt(document.getElementById('qty').value);
+    const product = PRICE * qty;
+    const total = product + shippingCost;
+    const save = (1000 * qty) - product;
+    document.getElementById('sumQty').textContent = qty;
+    document.getElementById('sumProduct').textContent = product.toLocaleString('bn-BD');
+    document.getElementById('sumShip').textContent = shippingCost;
+    document.getElementById('sumSave').textContent = save.toLocaleString('bn-BD');
+    document.getElementById('sumTotal').textContent = total.toLocaleString('bn-BD');
+  }
+
+  function validate() {
+    let valid = true;
+    const name = document.getElementById('custName').value.trim();
+    const phone = document.getElementById('custPhone').value.trim();
+    const address = document.getElementById('custAddress').value.trim();
+
+    if (!name) {
+      document.getElementById('nameErr').classList.add('show');
+      document.getElementById('custName').classList.add('invalid');
+      valid = false;
+    } else {
+      document.getElementById('nameErr').classList.remove('show');
+      document.getElementById('custName').classList.remove('invalid');
+    }
+
+    if (!phone || !/^01[3-9]\d{8}$/.test(phone)) {
+      document.getElementById('phoneErr').classList.add('show');
+      document.getElementById('custPhone').classList.add('invalid');
+      valid = false;
+    } else {
+      document.getElementById('phoneErr').classList.remove('show');
+      document.getElementById('custPhone').classList.remove('invalid');
+    }
+
+    if (!address) {
+      document.getElementById('addrErr').classList.add('show');
+      document.getElementById('custAddress').classList.add('invalid');
+      valid = false;
+    } else {
+      document.getElementById('addrErr').classList.remove('show');
+      document.getElementById('custAddress').classList.remove('invalid');
+    }
+
+    if (!selectedSize) {
+      document.getElementById('sizeErr').classList.add('show');
+      valid = false;
+    }
+
+    return valid;
+  }
+
+  function placeOrder() {
+    if (!validate()) {
+      document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+      return;
+    }
+
+    const name = document.getElementById('custName').value.trim();
+    const phone = document.getElementById('custPhone').value.trim();
+    const address = document.getElementById('custAddress').value.trim();
+    const qty = document.getElementById('qty').value;
+    const product = PRICE * parseInt(qty);
+    const total = product + shippingCost;
+    const shipArea = shippingCost === 60 ? 'ঢাকা সিটি' : 'ঢাকার বাইরে';
+
+    const message =
+`🛍️ নতুন অর্ডার!
+
+📦 পণ্য: Cotton T-shirt P1 (2pcs combo)
+👔 সাইজ: ${selectedSize}
+🔢 পরিমাণ: ${qty} সেট
+💰 পণ্য মূল্য: ৳${product}
+🚚 ডেলিভারি: ৳${shippingCost} (${shipArea})
+💵 মোট: ৳${total}
+
+👤 নাম: ${name}
+📱 ফোন: ${phone}
+📍 ঠিকানা: ${address}
+
+💳 পেমেন্ট: ক্যাশ অন ডেলিভারি`;
+
+    const encoded = encodeURIComponent(message);
+    const waUrl = `https://wa.me/${WHATSAPP}?text=${encoded}`;
+
+    // Show modal
+    document.getElementById('orderDetails').innerHTML =
+      `<strong>অর্ডার সারসংক্ষেপ:</strong><br>
+      পণ্য: Cotton T-Shirt (${selectedSize}) × ${qty} সেট<br>
+      মোট: ৳${total} (ক্যাশ অন ডেলিভারি)<br>
+      ঠিকানা: ${address}`;
+
+    document.getElementById('successModal').classList.add('show');
+
+    // Open WhatsApp
+    setTimeout(() => { window.open(waUrl, '_blank'); }, 300);
+  }
+
+  function reorder() {
+    closeModal();
+    // Reset form
+    document.getElementById('custName').value = '';
+    document.getElementById('custPhone').value = '';
+    document.getElementById('custAddress').value = '';
+    document.getElementById('qty').value = 1;
+    selectedSize = '';
+    shippingCost = 120;
+    document.querySelectorAll('.size-opt').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.shipping-opt').forEach(b => b.classList.remove('active'));
+    document.querySelector('[value="120"]').checked = true;
+    document.getElementById('shipOutside').classList.add('active');
+    updateSummary();
+    // Scroll to top
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function closeModal() {
+    document.getElementById('successModal').classList.remove('show');
+  }
+
+  // Smooth scroll for CTA buttons
+  document.querySelectorAll('a[href="#order"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  // Live total update on qty input change
+  document.getElementById('qty').addEventListener('change', updateSummary);
+</script>
+</body>
+</html>
